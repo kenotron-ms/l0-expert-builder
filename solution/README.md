@@ -26,9 +26,9 @@ the `from_roman` docstring in `solution/roman.py`.
 ```python
 from solution.roman import to_roman, from_roman
 
-print(to_roman(2024))      # "MMXXIV"
+print(to_roman(2024))  # "MMXXIV"
 print(from_roman("MMXXIV"))  # 2024
-print(from_roman("xiv"))     # 14  (case-insensitive)
+print(from_roman("xiv"))  # 14  (case-insensitive)
 ```
 
 ## Running the tests
